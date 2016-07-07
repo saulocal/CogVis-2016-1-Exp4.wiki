@@ -5,4 +5,4 @@ O arquivo getfilenames.sh deve estar contido no repositório das imagens do arfa
 Divida cada linha dos arfaces-data em dois arquivos:
 >m-001 até m-060 e w-001 até w-45 em arfaces-expression-data.1.txt
 
-m-061 até m-076 e w-046 até w-60 em arfaces-expression-data.2.txt 
+>m-061 até m-076 e w-046 até w-60 em arfaces-expression-data.2.txt 
