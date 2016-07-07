@@ -1,6 +1,10 @@
-O arquivo getfilenames.sh deve ser executado dentro do repositório das imagens do arfaces, que deve ser chamado arfaces, navegue até o diretório e utilize o comando abaixo. 
+Jogue o repositório de imagens do arfaces na pasta do experimento. 
+
+O arquivo getfilenames.sh deve ser executado dentro do repositório, que deve ser chamado arfaces, navegue até o diretório e utilize o comando abaixo. 
 
 > bash getfilenames.sh >& arfaces-data.txt
+
+Tal comando gerará uma saída contendo o arquivo de texto com o caminho de cada imagem na pasta.
 
 Divida cada linha dos arfaces-data.txt em dois arquivos:
 
