@@ -1,4 +1,4 @@
-Jogue o repositório de imagens do arfaces na pasta do experimento. 
+Jogue o repositório de imagens do arfaces e o model VGG Face na pasta do experimento.
 
 O arquivo getfilenames.sh deve ser executado dentro do repositório, que deve ser chamado arfaces, navegue até o diretório e utilize o comando abaixo. 
 
