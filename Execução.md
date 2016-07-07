@@ -12,7 +12,7 @@ Divida cada linha dos arfaces-data.txt em dois arquivos:
 
 >m-061 até m-076 e w-046 até w-60 em arfaces-expression-data.2.txt
 
-Caso já possua todos os arquivos, pule para esse passo.
+**Caso já possua todos os arquivos, pule para o passo abaixo**.
 
 Execute o arquivo run.sh para começar a realizar a execução do experimento. 
 
