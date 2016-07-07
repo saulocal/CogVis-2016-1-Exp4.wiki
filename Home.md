@@ -1,5 +1,7 @@
 Welcome to the CogVis-2016-1-Exp4 wiki!
 
+O relatório pode ser encontrado no Branch principal.
+
 Pré-requisitos:
 * Repositório de imagens ArFaces
 * VGG Face
