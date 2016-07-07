@@ -8,7 +8,7 @@ Divida cada linha dos arfaces-data em dois arquivos:
 
 >m-061 até m-076 e w-046 até w-60 em arfaces-expression-data.2.txt
 
-Execute o arquivo >run.sh< para começar a realizar a execução do experimento. 
+Execute o arquivo run.sh para começar a realizar a execução do experimento. 
 
 Caso não detenha hardware gráfico para o executar, remova o parâmetro:
 
