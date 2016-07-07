@@ -1,8 +1,8 @@
-O arquivo getfilenames.sh deve ser executado no repositório das imagens do arfaces, que deve ser chamado arfaces, para o executar utilize o comando abaixo. 
+O arquivo getfilenames.sh deve ser executado dentro do repositório das imagens do arfaces, que deve ser chamado arfaces, navegue até o diretório e utilize o comando abaixo. 
 
-> bash getfilenames.sh >& ardata.txt
+> bash getfilenames.sh >& arfaces-data.txt
 
-Divida cada linha dos arfaces-data em dois arquivos:
+Divida cada linha dos arfaces-data.txt em dois arquivos:
 
 >m-001 até m-060 e w-001 até w-45 em arfaces-expression-data.1.txt
 
